@@ -2,6 +2,7 @@
 
 - **[Home](https://github.com/Privinux/privinux/wiki)**
 - **[Roadmap & Tracking Matrix](https://github.com/Privinux/privinux/wiki/Roadmap-and-Tracking)**
+- **[Feature parity inventory](https://github.com/Privinux/privinux/wiki/Feature-Parity-Inventory)**
 - **[Architecture & Repository Layout](https://github.com/Privinux/privinux/wiki/Architecture-and-Repository-Layout)**
 - **[SSH CA Guide & Current Gaps](https://github.com/Privinux/privinux/wiki/SSH-CA-Guide-and-Gaps)**
 - **[Auth, Session & MFA Flow](https://github.com/Privinux/privinux/wiki/Auth-Session-and-MFA-Flow)**
